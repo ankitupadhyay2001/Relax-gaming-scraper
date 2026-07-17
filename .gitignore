@@ -1,0 +1,9 @@
+# Python virtual environment
+.venv/
+
+# Chrome profiles
+chrome_profile_worker_0/
+chrome_profile_worker_1/
+chrome_profile_worker_2/
+chrome_profile_worker_3/
+chrome_profile_worker_4/
